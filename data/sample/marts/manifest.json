@@ -1,0 +1,1152 @@
+{
+  "generated_utc": "2026-10-31T15:01:51.073174+00:00",
+  "data_cutoff_exclusive_utc": "2026-10-18T04:00:00Z",
+  "post_final_start_utc": "2026-07-20T04:00:00Z",
+  "definition_version": "review-corrections-2026-10-31",
+  "files": {
+    "mart_acq_daily.csv": {
+      "rows": 473,
+      "bytes": 17204,
+      "sha256": "45b4966aa04a50d14e2ae684d9b482bf0fb42dc3aa88fc0d0494f071165745e9"
+    },
+    "mart_after_final_sensitivity.csv": {
+      "rows": 21,
+      "bytes": 1226,
+      "sha256": "43568a3a4024180cb075ed796a165f79d4e1bada6c368f9bcc1d98bd316bb396"
+    },
+    "mart_calibration.csv": {
+      "rows": 74,
+      "bytes": 7523,
+      "sha256": "7d200f4081a756bd8907ab637a698d43ad233c26ce61b3ea61f8179cd5d2b9cd"
+    },
+    "mart_combo_weekly.csv": {
+      "rows": 242,
+      "bytes": 16926,
+      "sha256": "59b2735c21d362e4735ec195ddcd153dbf4e32273a4948de89a2108577b8227e"
+    },
+    "mart_conv_curve.csv": {
+      "rows": 180,
+      "bytes": 6899,
+      "sha256": "659b72106f4a2ab7ed01e5462a6ea88f3fa8ed0a3355ac786435376a1e679cc3"
+    },
+    "mart_conv_curve_segmented.csv": {
+      "rows": 540,
+      "bytes": 22173,
+      "sha256": "6372fca85b1b26ce6de018a09ff8ff25294e1c3c620930ae358245036bdb1e2f"
+    },
+    "mart_conv_quality.csv": {
+      "rows": 4630,
+      "bytes": 559628,
+      "sha256": "a6068ea94eba7f044b1f685cadf9330fdb6115944d027691060231b2245a1ba5"
+    },
+    "mart_conv_quality_mature.csv": {
+      "rows": 2067,
+      "bytes": 249718,
+      "sha256": "62adf9903feeccf9fe62c63a66de8fae39c702ba554b1f03183b94b34d67d67f"
+    },
+    "mart_conversion_return_separated.csv": {
+      "rows": 217,
+      "bytes": 12795,
+      "sha256": "2c1f32c9bce828f0faed48e99c076b4f54bce27d158e5a5e385ba386dbb08381"
+    },
+    "mart_first_bet.csv": {
+      "rows": 105,
+      "bytes": 7140,
+      "sha256": "20e2d7b35e5e10923d91f74a609cda2d0fb459c3e7ec82079d1c084b831f57b2"
+    },
+    "mart_first_direction_timing.csv": {
+      "rows": 43,
+      "bytes": 3367,
+      "sha256": "4e2435325feb447d6bb7df61a3fc864642ce647a9c86c361face9d8d7f944b78"
+    },
+    "mart_first_week.csv": {
+      "rows": 3022,
+      "bytes": 237704,
+      "sha256": "4925cf46c343a55972c1dd17d837a804f1f8481632fe577c31ec5336123d1b6e"
+    },
+    "mart_fixture.csv": {
+      "rows": 104,
+      "bytes": 23006,
+      "sha256": "9dc889ee0c3fc521facab7f81516898e5c179b7a796d7a13b0a237b00877ed5e"
+    },
+    "mart_inplay.csv": {
+      "rows": 30,
+      "bytes": 2265,
+      "sha256": "70972e949f9b270df50498bebcb3be02df64c1f5f815f01b80d851d53050e0e2"
+    },
+    "mart_overlap_audit.csv": {
+      "rows": 6,
+      "bytes": 284,
+      "sha256": "031ef27aeadb911bf42d8cd70427c38077f5b95e25c371bf25d577d50705d842"
+    },
+    "mart_pnl_coverage.csv": {
+      "rows": 18,
+      "bytes": 1443,
+      "sha256": "2ff41729cd04e92cc4ebd281919971c377c777a44d4da2b8deda5abdd852201b"
+    },
+    "mart_ret_by_entry_week.csv": {
+      "rows": 242,
+      "bytes": 11132,
+      "sha256": "16e87ab5e1e4da4117b1f90cfbba884508be6cb71dd298c5f3c65f460b45eba4"
+    },
+    "mart_ret_weekly.csv": {
+      "rows": 231,
+      "bytes": 8158,
+      "sha256": "8cf920901125ae3297a3cc249b8fe8edf30eec3a881a21d39314a4863398fe6d"
+    },
+    "mart_stage.csv": {
+      "rows": 11,
+      "bytes": 1132,
+      "sha256": "c4a1d63e04f619289a388002119d290e8c9d7ad9e79355597f76d4dd59370628"
+    },
+    "mart_subject.csv": {
+      "rows": 1143,
+      "bytes": 107321,
+      "sha256": "1e72155d89c17ddcc82f727080c1556fef5a14dca0e4061d5667d1e4697a999b"
+    },
+    "mart_team.csv": {
+      "rows": 48,
+      "bytes": 7472,
+      "sha256": "ef3c876fe7f015a6f0d7da3343d436d985bf40540709e182a75e51025a6ee441"
+    },
+    "mart_wallet_segments.csv": {
+      "rows": 745,
+      "bytes": 126455,
+      "sha256": "e2052afe2b32d0ae5047242d6ea72e0251ac04768f1a424665d751ef82d3e7fe"
+    },
+    "calibration_market_inputs.csv": {
+      "rows": 12502,
+      "bytes": 1787781,
+      "sha256": "a79cb207b1447394490ed060a92b30b397f5c44b9ab81b6aba803586ccbcad66"
+    },
+    "quality_overlap_comparison.csv": {
+      "rows": 34,
+      "bytes": 2151,
+      "sha256": "515b1e1085672c79eb6993fd36e2bdcbab70073b03288ee2d41860ccf5b2bd9c"
+    },
+    "separated_conversion_comparison.csv": {
+      "rows": 22,
+      "bytes": 1331,
+      "sha256": "7ba7bd1adb9ab772915d2d88654ea44e2b35998eefd6d679a01578c01056a8a8"
+    },
+    "first_week_standardised.csv": {
+      "rows": 6,
+      "bytes": 728,
+      "sha256": "5ed38fde28c32685b5c17d6f125c5752a5fc790e7f67c1046281cf67d086bcb5"
+    },
+    "calibration_fixture_bootstrap.csv": {
+      "rows": 74,
+      "bytes": 7159,
+      "sha256": "0902a669b91e8b4f2bc6c1ee24b305a92f8d924e4e97fd5af1699d0038cfc040"
+    },
+    "calibration_error_summary.csv": {
+      "rows": 8,
+      "bytes": 1007,
+      "sha256": "f2e5ccbd51ea499c98d98f8548951b014e8870f273d858d51984a35d283835a5"
+    },
+    "snapshot_counts.csv": {
+      "rows": 1,
+      "bytes": 82,
+      "sha256": "38abbfa37ffcf1e1ebaa7bee24b539402036a87c476d1624e44490c310616ad2"
+    },
+    "first_direction_close_diagnostic.csv": {
+      "rows": 1,
+      "bytes": 62,
+      "sha256": "b40e280a87165628936f696c14fe1475bf9e71739cccf40928927d605d9195b0"
+    }
+  },
+  "schemas": {
+    "mart_acq_daily": [
+      [
+        "date_ny",
+        "DATE"
+      ],
+      [
+        "n_matches",
+        "BIGINT"
+      ],
+      [
+        "match_stage",
+        "VARCHAR"
+      ],
+      [
+        "is_tournament",
+        "BOOLEAN"
+      ],
+      [
+        "entrants",
+        "BIGINT"
+      ],
+      [
+        "new_wallets",
+        "BIGINT"
+      ],
+      [
+        "existing_wallets",
+        "BIGINT"
+      ],
+      [
+        "new_normal",
+        "BIGINT"
+      ],
+      [
+        "existing_normal",
+        "BIGINT"
+      ]
+    ],
+    "mart_after_final_sensitivity": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "tenure",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "entered_after_final",
+        "BOOLEAN"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "conversion_population",
+        "HUGEINT"
+      ],
+      [
+        "converted_30d",
+        "HUGEINT"
+      ],
+      [
+        "post_final_participants",
+        "HUGEINT"
+      ]
+    ],
+    "mart_calibration": [
+      [
+        "event_group",
+        "VARCHAR"
+      ],
+      [
+        "bin_from",
+        "DOUBLE"
+      ],
+      [
+        "markets",
+        "BIGINT"
+      ],
+      [
+        "fixtures",
+        "BIGINT"
+      ],
+      [
+        "avg_price",
+        "DOUBLE"
+      ],
+      [
+        "share_won",
+        "DOUBLE"
+      ],
+      [
+        "signed_gap",
+        "DOUBLE"
+      ],
+      [
+        "absolute_bin_gap",
+        "DOUBLE"
+      ]
+    ],
+    "mart_combo_weekly": [
+      [
+        "week",
+        "DATE"
+      ],
+      [
+        "combo_kind",
+        "VARCHAR"
+      ],
+      [
+        "tenure",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "trades",
+        "BIGINT"
+      ],
+      [
+        "usd_wallet_side",
+        "DOUBLE"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "combos",
+        "BIGINT"
+      ]
+    ],
+    "mart_conv_curve": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "day",
+        "BIGINT"
+      ],
+      [
+        "population",
+        "BIGINT"
+      ],
+      [
+        "converted",
+        "HUGEINT"
+      ],
+      [
+        "eligible_population",
+        "BIGINT"
+      ],
+      [
+        "converted_eligible",
+        "BIGINT"
+      ]
+    ],
+    "mart_conv_curve_segmented": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "day",
+        "BIGINT"
+      ],
+      [
+        "population",
+        "BIGINT"
+      ],
+      [
+        "converted",
+        "BIGINT"
+      ],
+      [
+        "eligible_population",
+        "BIGINT"
+      ],
+      [
+        "converted_eligible",
+        "BIGINT"
+      ]
+    ],
+    "mart_conv_quality": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "entry_family",
+        "VARCHAR"
+      ],
+      [
+        "entry_week",
+        "DATE"
+      ],
+      [
+        "features_end_before_post_final",
+        "BOOLEAN"
+      ],
+      [
+        "first_destination",
+        "VARCHAR"
+      ],
+      [
+        "first_destination_sport",
+        "VARCHAR"
+      ],
+      [
+        "days_tier",
+        "VARCHAR"
+      ],
+      [
+        "usd_tier",
+        "VARCHAR"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "other_trades_30d",
+        "HUGEINT"
+      ],
+      [
+        "other_usd_30d",
+        "DOUBLE"
+      ],
+      [
+        "other_markets_30d",
+        "HUGEINT"
+      ],
+      [
+        "usd_wc",
+        "DOUBLE"
+      ],
+      [
+        "retained_90d",
+        "HUGEINT"
+      ]
+    ],
+    "mart_conv_quality_mature": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "entry_family",
+        "VARCHAR"
+      ],
+      [
+        "entry_week",
+        "DATE"
+      ],
+      [
+        "features_end_before_post_final",
+        "BOOLEAN"
+      ],
+      [
+        "first_destination",
+        "VARCHAR"
+      ],
+      [
+        "first_destination_sport",
+        "VARCHAR"
+      ],
+      [
+        "days_tier",
+        "VARCHAR"
+      ],
+      [
+        "usd_tier",
+        "VARCHAR"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "other_trades_30d",
+        "HUGEINT"
+      ],
+      [
+        "other_usd_30d",
+        "DOUBLE"
+      ],
+      [
+        "other_markets_30d",
+        "HUGEINT"
+      ],
+      [
+        "usd_wc",
+        "DOUBLE"
+      ],
+      [
+        "retained_90d",
+        "HUGEINT"
+      ]
+    ],
+    "mart_conversion_return_separated": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "entry_week",
+        "DATE"
+      ],
+      [
+        "entry_family",
+        "VARCHAR"
+      ],
+      [
+        "feature_days",
+        "INTEGER"
+      ],
+      [
+        "converted_in_feature_window",
+        "BOOLEAN"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "post_final_participants",
+        "HUGEINT"
+      ]
+    ],
+    "mart_first_bet": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "first_direction_settlement_outcome",
+        "VARCHAR"
+      ],
+      [
+        "first_market_pnl_tier",
+        "VARCHAR"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "conv_population",
+        "HUGEINT"
+      ],
+      [
+        "converted_30d",
+        "HUGEINT"
+      ],
+      [
+        "retained_90d",
+        "HUGEINT"
+      ],
+      [
+        "first_market_pnl",
+        "DOUBLE"
+      ]
+    ],
+    "mart_first_direction_timing": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "first_direction_settlement_outcome",
+        "VARCHAR"
+      ],
+      [
+        "conversion_timing_vs_close",
+        "VARCHAR"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "converters_30d",
+        "HUGEINT"
+      ],
+      [
+        "post_final_participants",
+        "HUGEINT"
+      ],
+      [
+        "pnl_unknown",
+        "BIGINT"
+      ],
+      [
+        "losing_direction_positive_market_pnl",
+        "BIGINT"
+      ]
+    ],
+    "mart_first_week": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "entry_week",
+        "DATE"
+      ],
+      [
+        "entry_family",
+        "VARCHAR"
+      ],
+      [
+        "active_days_tier",
+        "VARCHAR"
+      ],
+      [
+        "trades_tier",
+        "VARCHAR"
+      ],
+      [
+        "markets_tier",
+        "VARCHAR"
+      ],
+      [
+        "first_trade_tier",
+        "VARCHAR"
+      ],
+      [
+        "converted_7d",
+        "BOOLEAN"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "retained_90d",
+        "HUGEINT"
+      ]
+    ],
+    "mart_fixture": [
+      [
+        "fixture_id",
+        "VARCHAR"
+      ],
+      [
+        "fixture_title",
+        "VARCHAR"
+      ],
+      [
+        "home_code",
+        "VARCHAR"
+      ],
+      [
+        "away_code",
+        "VARCHAR"
+      ],
+      [
+        "date_ny",
+        "DATE"
+      ],
+      [
+        "kickoff_utc",
+        "TIMESTAMP WITH TIME ZONE"
+      ],
+      [
+        "stage",
+        "VARCHAR"
+      ],
+      [
+        "stage_order",
+        "INTEGER"
+      ],
+      [
+        "trades",
+        "BIGINT"
+      ],
+      [
+        "volume_shares",
+        "DOUBLE"
+      ],
+      [
+        "usd_traded",
+        "DOUBLE"
+      ],
+      [
+        "usd_normal",
+        "DOUBLE"
+      ],
+      [
+        "usd_traded_after_kickoff",
+        "DOUBLE"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "normal_wallets",
+        "BIGINT"
+      ],
+      [
+        "entrants",
+        "BIGINT"
+      ],
+      [
+        "new_entrants",
+        "BIGINT"
+      ],
+      [
+        "new_normal_entrants",
+        "BIGINT"
+      ],
+      [
+        "new_converted_30d",
+        "HUGEINT"
+      ],
+      [
+        "new_retained_90d",
+        "HUGEINT"
+      ]
+    ],
+    "mart_inplay": [
+      [
+        "timing",
+        "VARCHAR"
+      ],
+      [
+        "tenure",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "trades",
+        "BIGINT"
+      ],
+      [
+        "usd_wallet_side",
+        "DOUBLE"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ]
+    ],
+    "mart_overlap_audit": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "converters_30d",
+        "BIGINT"
+      ],
+      [
+        "overlapping_windows",
+        "BIGINT"
+      ],
+      [
+        "first_conversion_in_outcome_window",
+        "BIGINT"
+      ]
+    ],
+    "mart_pnl_coverage": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "tenure",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "wallet_markets",
+        "HUGEINT"
+      ],
+      [
+        "unknown_wallet_markets",
+        "HUGEINT"
+      ],
+      [
+        "incomplete_wallets",
+        "BIGINT"
+      ],
+      [
+        "profitable_complete_wallets",
+        "BIGINT"
+      ],
+      [
+        "known_market_pnl",
+        "DOUBLE"
+      ]
+    ],
+    "mart_ret_by_entry_week": [
+      [
+        "entry_week",
+        "DATE"
+      ],
+      [
+        "tenure",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "retained_90d",
+        "HUGEINT"
+      ],
+      [
+        "conv_population",
+        "HUGEINT"
+      ],
+      [
+        "converted_30d",
+        "HUGEINT"
+      ]
+    ],
+    "mart_ret_weekly": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "entry_period_order",
+        "INTEGER"
+      ],
+      [
+        "tenure",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "week",
+        "BIGINT"
+      ],
+      [
+        "active_wallets",
+        "BIGINT"
+      ]
+    ],
+    "mart_stage": [
+      [
+        "stage_or_family",
+        "VARCHAR"
+      ],
+      [
+        "stage_order",
+        "INTEGER"
+      ],
+      [
+        "markets",
+        "BIGINT"
+      ],
+      [
+        "trades",
+        "BIGINT"
+      ],
+      [
+        "volume_shares",
+        "DOUBLE"
+      ],
+      [
+        "usd_traded",
+        "DOUBLE"
+      ],
+      [
+        "usd_normal",
+        "DOUBLE"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "normal_wallets",
+        "BIGINT"
+      ]
+    ],
+    "mart_subject": [
+      [
+        "subject_key",
+        "VARCHAR"
+      ],
+      [
+        "subject_name",
+        "VARCHAR"
+      ],
+      [
+        "subject_type",
+        "VARCHAR"
+      ],
+      [
+        "markets",
+        "BIGINT"
+      ],
+      [
+        "trades",
+        "BIGINT"
+      ],
+      [
+        "volume_shares",
+        "DOUBLE"
+      ],
+      [
+        "usd_traded",
+        "DOUBLE"
+      ],
+      [
+        "usd_normal",
+        "DOUBLE"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "normal_wallets",
+        "BIGINT"
+      ]
+    ],
+    "mart_team": [
+      [
+        "team_code",
+        "VARCHAR"
+      ],
+      [
+        "team_name",
+        "VARCHAR"
+      ],
+      [
+        "group_letter",
+        "VARCHAR"
+      ],
+      [
+        "matches",
+        "BIGINT"
+      ],
+      [
+        "usd_matches",
+        "DOUBLE"
+      ],
+      [
+        "new_entrants_matches",
+        "HUGEINT"
+      ],
+      [
+        "usd_team_markets",
+        "DOUBLE"
+      ],
+      [
+        "usd_team_match_markets",
+        "DOUBLE"
+      ],
+      [
+        "usd_team_tournament_markets",
+        "DOUBLE"
+      ],
+      [
+        "usd_normal_team_markets",
+        "DOUBLE"
+      ],
+      [
+        "volume_shares_team_markets",
+        "DOUBLE"
+      ],
+      [
+        "wallets_team_markets",
+        "BIGINT"
+      ],
+      [
+        "entrants_team_markets",
+        "BIGINT"
+      ],
+      [
+        "new_entrants_team_markets",
+        "BIGINT"
+      ]
+    ],
+    "mart_wallet_segments": [
+      [
+        "entry_period",
+        "VARCHAR"
+      ],
+      [
+        "entry_period_order",
+        "INTEGER"
+      ],
+      [
+        "tenure",
+        "VARCHAR"
+      ],
+      [
+        "wallet_type",
+        "VARCHAR"
+      ],
+      [
+        "entry_family",
+        "VARCHAR"
+      ],
+      [
+        "entry_stage",
+        "VARCHAR"
+      ],
+      [
+        "entry_event_group",
+        "VARCHAR"
+      ],
+      [
+        "entry_market_type",
+        "VARCHAR"
+      ],
+      [
+        "wallets",
+        "BIGINT"
+      ],
+      [
+        "conv_population",
+        "HUGEINT"
+      ],
+      [
+        "converted_3d",
+        "HUGEINT"
+      ],
+      [
+        "converted_7d",
+        "HUGEINT"
+      ],
+      [
+        "converted_30d",
+        "HUGEINT"
+      ],
+      [
+        "retained_90d",
+        "HUGEINT"
+      ],
+      [
+        "active_m1",
+        "HUGEINT"
+      ],
+      [
+        "active_m2",
+        "HUGEINT"
+      ],
+      [
+        "active_m3",
+        "HUGEINT"
+      ],
+      [
+        "active_all_3_months",
+        "HUGEINT"
+      ],
+      [
+        "post_final_active_days",
+        "HUGEINT"
+      ],
+      [
+        "post_final_trades_other",
+        "HUGEINT"
+      ],
+      [
+        "post_final_usd_other",
+        "DOUBLE"
+      ],
+      [
+        "trades_wc",
+        "HUGEINT"
+      ],
+      [
+        "usd_wc",
+        "DOUBLE"
+      ]
+    ]
+  },
+  "market_universe_sha256": "3c6cb831bef0be11c2fba1ec15ce1bafefb60483b1c6e9f8d1454b2a1d341b18",
+  "wallet_map_sha256_id8be_then_address_bytes": "487d3d810888a4476abb6636b6485087add37b1e9460abda832c297ced2966d9",
+  "code_sha256": {
+    "sql/00_raw.sql": "369296b7810f8a5aebb0394bdf5ed742674148a682657118f811dac943e1af54",
+    "sql/10_dim_team.sql": "c6ac5fd2460723ec05e569baaf3c866859763b47c1e68bf05f989017080955f2",
+    "sql/11_dim_fixture.sql": "5a5cb63b08c3b80ef574cf9555c6ad796d11b921e19f60f085b398cb47390db2",
+    "sql/12_dim_date.sql": "69a13f624c8f265b27a77c602f5786d1948c8c74ff59fde662b765111cd74106",
+    "sql/13_dim_market.sql": "64e1f58c842f288dc40fd6b7eab1542e2c35f17860f31bb83e5f6c9002b7c89e",
+    "sql/14_raw_enrichment.sql": "87109aa5caab4a4f9d5bed3d4c2b4392e338f4c9d0c87a0485cda6d1478cfec7",
+    "sql/14_stg_other_market.sql": "f446f475d4f3567db4b80b00de8cd3d6ab93ce1acdbfac15798ebb5d7ae0b17a",
+    "sql/15_dim_market_other.sql": "8bb9145aef421a900be658d7e1267d5f162cc5cdad3f0aecf9ea566b2860bd9a",
+    "sql/20_wallet_map.sql": "d7bd7706fc5febe09a18b8a8e684a784c0795d96dae5a87fc66730fc5ad7ef0d",
+    "sql/21_stg_activity.sql": "4b1dbe4b605a20fe409b825eab82ddb84ae570dac991881fb6e8b52760086cf7",
+    "sql/30_fact_wc_trade.sql": "e5ff49ce5d65c7f0ab2d9a900abf2dda531ced2b874320e9f7fd23a2d509ec47",
+    "sql/31_fact_wallet_day.sql": "1239cbe86f8da68105c6f171362488cf0beb887c29380e7391b93f67bacd6753",
+    "sql/32_fact_wallet_market.sql": "f8519dd05604d50deddf42e3702e0d61557c75612ac5a9baa86064b7f9b10bab",
+    "sql/40_dim_wallet.sql": "cbd55eec9072a173285cc7b17ef474a3f76ea2a230cdf691bdba62d427c34cbc",
+    "sql/60_wallet_features.sql": "238e34b6bf681a68da6bdc2b4804180357ea6e34fe09ba9ce6f7b4aa6ac4840c",
+    "sql/70_v_wallet.sql": "b936a2b1d9788d5c385f6d9367c7a323fb05ba24f98ebcce0b4c9e3ce2d7cc61",
+    "sql/80_marts.sql": "7ab46c2955a8646c9bb273bc9ef7ae69d192f767f703ee7ec0ac6983bbaebff0",
+    "sql/81_review_marts.sql": "69471dc1d037415af0534bbac71f8e90a8cc17c246d97fa9d6cb74c57733faa3",
+    "sql/checks/bootstrap/00_base.sql": "58084e25c6cf0c227b0a3716ac1485d336f4797e84b5b3f5e0535786e9548566",
+    "sql/checks/common/81_review.sql": "4b99f8c05e9b79d220eb68c5e11784a624d89c5d728534cc4f3bf984f2b16a41",
+    "sql/checks/sample/00_model.sql": "c1e01cc604fbe9b190e332e09f829e1f899a814a6cc0eb63444fa8bdc0122527",
+    "sql/tests/00_raw.sql": "75c36efb27ad3d92eb905db0e8b486d381e0492dd8d4833df2fbc9f44107a437",
+    "sql/tests/10_dims.sql": "5df2ddcd7bb9d0a9af5f8398312442f455e15bd9dd72e6900d79f4e90e480e78",
+    "sql/tests/13_dim_market.sql": "0ff49ab2d7eee18da39e2168c9e33bc49ff2cf5cd127a768e0dfa8059dc9b865",
+    "sql/tests/15_dim_market_other.sql": "a57b9dc262cf5d0f364861f6b2d84f382344bf1e49c58dd50acb68d8bd485ab4",
+    "sql/tests/20_wallets_facts.sql": "ce4650e8a9fce979e357c39e0ae5e3ca8b8d2e47fed76ffc52ef703680b65884",
+    "sql/tests/30_external_volume.sql": "81ff7141c39f6c409ca2e38841e835f9ccbe58488e7be9a3f9182410a882eea0",
+    "sql/tests/60_wallet_features.sql": "64cd55379752a26c06a9e53aefea81ed69d890b607674384ffad7fdf04a2f615",
+    "sql/tests/70_v_wallet.sql": "69874822a0c6adcbbef3f9caa95b060a46212fdd5df2d0ce294a819cb8047dc4",
+    "sql/tests/80_marts.sql": "fcf234f5e722d8b20304a2da492b99fca0ea91f4ea3b801853638c74b40e8fb2",
+    "scripts/benchmark_wallet_history_workers.py": "9b4a2a906be873f576b425f8744002e74ed0e2b79488d4a925b8c026b579abdf",
+    "scripts/build_db.py": "8a7d3d53467baa8ff990b9e3fb913d3704108d847438d9fdf3eb941e42651644",
+    "scripts/build_wallet_master.py": "9153f4645332a3458afaf7c8a1504758b01dd1ef5e1ab8289c137100d3eb9664",
+    "scripts/collect_wallet_history_scale_production.py": "61e218aef6e70606a809b2f38ab33cbe42743b654d23871a0a5b058b96bd9dc8",
+    "scripts/compact_market_trades.py": "97746b4ff8749549a6f7cb1658b2e484f6f3ac4178c4f6f48605cad1392a8c7e",
+    "scripts/export_analysis.py": "1189b604996cac51dac02473bc086f96af6d4e6f78d387a6fd7ecd6f5391044d",
+    "scripts/fetch_combo_legs.py": "1978ff3813c91fd14b8468d9efaa332fc38c98ddae447cc480e4df1e5ae56063",
+    "scripts/fetch_event_tags.py": "badb1ccda129073e3219f6f516707d6a892f01c3c4c994e3a8d032d00207882d",
+    "scripts/fetch_google_trends.py": "1471c5a143a35b440a45a7fa91a0d7ba69f51d5595b90ca7feb44c3d26b900c6",
+    "scripts/fetch_market_trades_v2.py": "afdc029535fa102b72bd5686e7395380c2201f7b4154a30b779600c332f214c0",
+    "scripts/fetch_polymarket_event_parquet.py": "e3cc8d77783b9612aec12ff6906cf2cbf33d9036cfbde9db63c7f732126ee802",
+    "scripts/fetch_wallet_history.py": "8936fa11bf39a43c8229f8e73df4b82c2632ae9f2f56bf67e26da35d888e6879",
+    "scripts/fetch_wallet_history_100.py": "af25a695140aa3cb8ae48f216b68d98a2af96c4296e54eade5e203ebbac40e0d",
+    "scripts/fix_market_universe_20261022.py": "48c0ddf1ed09e9609f53fbd8b7c4914760a405bb5fbf64d3a892ed4ec4323dd4",
+    "scripts/probe_market_trade_volume.py": "b034d77b997f14fb874717eff023daf083596099fbd0a86cae107c4b8944adbc",
+    "scripts/qc_dedup_polymarket_event.py": "8b7d266fe7f2942342badff36b472fc8fd955d85648105d7e1243d7dfc97b34c",
+    "scripts/qc_dedup_wallet_history_production.py": "cea1d6d9042abbf84ec4ab3d5e65d97b6b8740738fadd044e7ab2567a7c4fe6b",
+    "scripts/qc_market_trades.py": "a1c3d019d5827ba033704b22f5d007db9cca9d4bac912c1289dfd5460b2a96e4",
+    "scripts/qc_wallet_history.py": "0e953f00fe514c3b09a1e97d6adb2753b4025bf93f1d3df792e7e352eacc8cb3",
+    "scripts/rebuild_duckdb_views.py": "4afa135ac764bfba8548a456a60add25c4e497efb5d32d5b7a9bd9f9434c8457",
+    "scripts/relocate_raw_views.py": "bcd4b5bfdfdf237bee1203c39d959e8822c1871e0331f1c88db3df3c902c2d93",
+    "scripts/validate_data.py": "ce923490e083bd092c2dfabcce844709fe2fb903f47567c88ccca60c39dc12a8",
+    "scripts/validate_onchain.py": "e51f4735f9a6e20e52e3f299254ef36de700dc03743e7722e967700baf75a305",
+    "scripts/validate_onchain_compare.py": "4590149dc3170084233db56ddd6dc69d00e38caae0661ad42a081cf8d7d371f2",
+    "scripts/validate_traded_diff.py": "d248dcb25104c1f9193234b735dcf0e9d990f5d16468ea1dfbcc804fc833243e",
+    "scripts/verify_fresh_build.py": "b72cb39a14bccecb85a53fa99f1d20d445d051136b5e314e6c34f7b4f220430e"
+  }
+}

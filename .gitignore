@@ -1,0 +1,19 @@
+# Raw and derived data stay out of git: ~50 GB of wallet histories, the 7 GB DuckDB file, Parquet caches.
+data/*
+!data/sample/
+!data/google_trends/
+*.parquet
+*.duckdb
+*.duckdb.wal
+market_universe/archive/
+market_universe/*.csv
+logs/
+outputs/
+
+.venv/
+__pycache__/
+*.py[cod]
+*.tmp
+*.partial
+.DS_Store
+.pytest_cache/

@@ -1,0 +1,4 @@
+2026-10-25T19:46:34.772268+00:00
+2026-10-25T20:21:22.206587+00:00 daily_world
+2026-10-25T20:22:06.659308+00:00 daily_world_vs_world_cup weekly_world
+2026-10-25T20:20:00+00:00 daily_us (refetched in a fresh session; the first daily_world was US data, a pytrends session bug)

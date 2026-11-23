@@ -1,0 +1,13 @@
+category,priority,label
+combo,1,"Combo (parlay), legs not visible"
+esports,2,Esports
+sports,3,Sports
+crypto,4,Crypto
+weather_science,5,Weather and science
+mentions,6,Mentions and post counts
+geopolitics,7,Geopolitics
+economy_finance,8,Economy and finance
+politics,9,Politics and elections
+tech_ai,10,Tech and AI
+culture,11,Culture and entertainment
+other,12,Other

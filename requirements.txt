@@ -1,0 +1,25 @@
+# Python 3.12+ (the production run used 3.14 on Linux/ARM64; the database was built with DuckDB 1.5.6).
+# The analysis database (data/analysis/world_cup.duckdb) needs DuckDB >= 1.5 to open.
+
+# Data collection (Polymarket Data API and Gamma API)
+requests==2.34.2
+orjson==3.13.0
+
+# Storage and the analysis database
+pyarrow==23.0.1
+duckdb==1.5.6
+pytz==2026.5          # DuckDB returns time-zone-aware timestamps to Python through it
+
+# Tables, exports and the market list (Excel)
+pandas==3.0.6
+numpy>=1.26,<3
+openpyxl==3.1.5
+
+# Tests on the aggregate sample (no raw data needed)
+pytest>=8
+
+# The 12 README charts (scripts/plot_readme_figures.py)
+matplotlib>=3.10
+
+# Optional, not imported by the pipeline:
+#   py-spy>=0.4 to profile the collector; pytrends==4.9.2 (separate venv, unofficial scraper) for scripts/fetch_google_trends.py

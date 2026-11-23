@@ -1,0 +1,106 @@
+entry_period,wallet_type,first_direction_settlement_outcome,first_market_pnl_tier,wallets,conv_population,converted_30d,retained_90d,first_market_pnl
+build_up,high_frequency,lost,lost < $10,3,3.0,3.0,0.0,-1.138918
+build_up,high_frequency,won,lost < $10,7,7.0,7.0,5.0,-16.776299000000314
+build_up,market_maker,lost,lost $10-100,1,1.0,1.0,0.0,-64.09476000000001
+build_up,market_maker,lost,lost < $10,6,6.0,5.0,6.0,-4.206908
+build_up,market_maker,lost,lost > $100,5,5.0,4.0,3.0,-210242.613206
+build_up,market_maker,lost,unknown,1,1.0,1.0,1.0,
+build_up,market_maker,lost,won $10-100,2,2.0,1.0,2.0,85.45055900000004
+build_up,market_maker,lost,won > $100,2,2.0,2.0,2.0,63468.107109999764
+build_up,market_maker,won,lost < $10,2,2.0,2.0,2.0,-0.10181099999999987
+build_up,market_maker,won,unknown,4,4.0,4.0,1.0,
+build_up,market_maker,won,won <= $10,1,1.0,1.0,1.0,0.5113250000000011
+build_up,market_maker,won,won > $100,4,4.0,2.0,2.0,1514805.2319389982
+build_up,normal,lost,even,6,6.0,5.0,0.0,0.0
+build_up,normal,lost,lost $10-100,1712,1712.0,595.0,257.0,-56895.652031000005
+build_up,normal,lost,lost < $10,2249,2249.0,1073.0,338.0,-6829.431309000003
+build_up,normal,lost,lost > $100,777,777.0,240.0,118.0,-1152315.0699679996
+build_up,normal,lost,unknown,9,9.0,6.0,2.0,
+build_up,normal,lost,won $10-100,110,110.0,50.0,34.0,3984.2897219999995
+build_up,normal,lost,won <= $10,275,275.0,150.0,68.0,730.5620079999998
+build_up,normal,lost,won > $100,73,73.0,24.0,11.0,71409.30513599998
+build_up,normal,won,lost $10-100,61,61.0,28.0,14.0,-1693.2751969999974
+build_up,normal,won,lost < $10,1276,1276.0,326.0,105.0,-630.5665600000002
+build_up,normal,won,lost > $100,12,12.0,2.0,1.0,-15559.970182999801
+build_up,normal,won,unknown,89,89.0,9.0,1.0,
+build_up,normal,won,won $10-100,436,436.0,174.0,128.0,15353.684183000001
+build_up,normal,won,won <= $10,945,945.0,474.0,226.0,2727.5897429999995
+build_up,normal,won,won > $100,238,238.0,65.0,54.0,630552.9947149997
+early,high_frequency,lost,even,1,0.0,0.0,0.0,0.0
+early,high_frequency,lost,lost < $10,6,0.0,0.0,0.0,-1.5874579999999991
+early,high_frequency,lost,lost > $100,1,0.0,0.0,0.0,-263.4499459999998
+early,high_frequency,lost,unknown,1,0.0,0.0,1.0,
+early,high_frequency,won,lost < $10,6,0.0,0.0,3.0,-16.465564000008374
+early,high_frequency,won,unknown,1,0.0,0.0,1.0,
+early,market_maker,lost,lost $10-100,2,0.0,0.0,1.0,-77.48885300001422
+early,market_maker,lost,lost < $10,5,0.0,0.0,5.0,-11.64299099999964
+early,market_maker,lost,lost > $100,5,0.0,0.0,4.0,-28267.108842
+early,market_maker,lost,unknown,1,0.0,0.0,1.0,
+early,market_maker,lost,won <= $10,1,0.0,0.0,1.0,0.13251400000001468
+early,market_maker,lost,won > $100,4,0.0,0.0,3.0,6645.370063999493
+early,market_maker,won,lost $10-100,1,0.0,0.0,0.0,-40.00120200030506
+early,market_maker,won,lost < $10,2,0.0,0.0,1.0,-0.38237999999999983
+early,market_maker,won,lost > $100,3,0.0,0.0,1.0,-6159.876885000008
+early,market_maker,won,unknown,3,0.0,0.0,3.0,
+early,market_maker,won,won > $100,1,0.0,0.0,1.0,1819.9923960000006
+early,normal,lost,even,146,0.0,0.0,7.0,0.0
+early,normal,lost,lost $10-100,998,0.0,0.0,125.0,-35115.86020299999
+early,normal,lost,lost < $10,2712,0.0,0.0,235.0,-7269.917120000001
+early,normal,lost,lost > $100,391,0.0,0.0,78.0,-388905.3940689998
+early,normal,lost,unknown,6,0.0,0.0,2.0,
+early,normal,lost,won $10-100,164,0.0,0.0,33.0,4621.679670999994
+early,normal,lost,won <= $10,395,0.0,0.0,59.0,825.6218950000001
+early,normal,lost,won > $100,70,0.0,0.0,21.0,116451.60194900035
+early,normal,won,even,684,0.0,0.0,106.0,0.0
+early,normal,won,lost $10-100,61,0.0,0.0,16.0,-1741.1697029999968
+early,normal,won,lost < $10,4826,0.0,0.0,1806.0,-2108.575009000045
+early,normal,won,lost > $100,19,0.0,0.0,2.0,-6063.758157000186
+early,normal,won,unknown,11,0.0,0.0,1.0,
+early,normal,won,won $10-100,425,0.0,0.0,83.0,15534.043295999998
+early,normal,won,won <= $10,1081,0.0,0.0,248.0,1948.6380670000378
+early,normal,won,won > $100,240,0.0,0.0,54.0,259748.07513799996
+tournament,high_frequency,lost,lost $10-100,6,6.0,6.0,3.0,-240.950478
+tournament,high_frequency,lost,lost < $10,10,10.0,10.0,5.0,-19.904682999999995
+tournament,high_frequency,lost,lost > $100,3,3.0,1.0,0.0,-2423245.170145003
+tournament,high_frequency,lost,won $10-100,1,1.0,0.0,0.0,10.893035000000015
+tournament,high_frequency,lost,won <= $10,1,1.0,0.0,0.0,3.7759629999999973
+tournament,high_frequency,lost,won > $100,1,1.0,0.0,0.0,112.54111599999942
+tournament,high_frequency,won,even,1,1.0,1.0,1.0,0.0
+tournament,high_frequency,won,lost < $10,2,2.0,2.0,2.0,-6.364229000000009
+tournament,high_frequency,won,unknown,3,3.0,1.0,1.0,
+tournament,high_frequency,won,won $10-100,4,4.0,4.0,2.0,160.2597909999996
+tournament,high_frequency,won,won <= $10,11,11.0,9.0,5.0,31.432175000000004
+tournament,high_frequency,won,won > $100,5,5.0,3.0,1.0,4943276.812751997
+tournament,market_maker,lost,even,1,1.0,1.0,0.0,0.0
+tournament,market_maker,lost,lost $10-100,26,26.0,21.0,25.0,-1111.5048579999998
+tournament,market_maker,lost,lost < $10,43,43.0,42.0,41.0,-71.85696699999998
+tournament,market_maker,lost,lost > $100,86,86.0,54.0,51.0,-9051353.305212006
+tournament,market_maker,lost,unknown,1,1.0,1.0,1.0,
+tournament,market_maker,lost,won $10-100,6,6.0,6.0,5.0,122.43829400000003
+tournament,market_maker,lost,won <= $10,8,8.0,8.0,8.0,14.258509000000112
+tournament,market_maker,lost,won > $100,7,7.0,4.0,3.0,12182.514943999922
+tournament,market_maker,won,lost $10-100,5,5.0,2.0,2.0,-214.6779370000005
+tournament,market_maker,won,lost < $10,22,22.0,18.0,20.0,-29.3782729999999
+tournament,market_maker,won,lost > $100,2,2.0,1.0,1.0,-96519.31037100016
+tournament,market_maker,won,unknown,5,5.0,2.0,3.0,
+tournament,market_maker,won,won $10-100,29,29.0,25.0,26.0,1221.8275130000468
+tournament,market_maker,won,won <= $10,43,43.0,37.0,37.0,107.04732099999899
+tournament,market_maker,won,won > $100,69,69.0,43.0,45.0,18629220.804352026
+tournament,normal,lost,even,5,5.0,2.0,2.0,0.0
+tournament,normal,lost,lost $10-100,23700,23700.0,6023.0,3551.0,-750403.3073300007
+tournament,normal,lost,lost < $10,35895,35895.0,11097.0,5964.0,-119827.31190300001
+tournament,normal,lost,lost > $100,7543,7543.0,1627.0,1076.0,-12602178.472441997
+tournament,normal,lost,unknown,139,139.0,12.0,9.0,
+tournament,normal,lost,won $10-100,773,773.0,304.0,175.0,25339.852854999997
+tournament,normal,lost,won <= $10,1639,1639.0,743.0,424.0,4417.020275999999
+tournament,normal,lost,won > $100,279,279.0,99.0,60.0,655515.2812549999
+tournament,normal,split,lost < $10,1,1.0,1.0,1.0,-0.5399699999999998
+tournament,normal,split,won <= $10,1,1.0,1.0,1.0,0.06422999999999979
+tournament,normal,won,even,2,2.0,1.0,0.0,0.0
+tournament,normal,won,lost $10-100,459,459.0,175.0,89.0,-15138.993324999996
+tournament,normal,won,lost < $10,15344,15344.0,2748.0,862.0,-14047.622550000353
+tournament,normal,won,lost > $100,145,145.0,40.0,27.0,-80824.4353720003
+tournament,normal,won,unknown,646,646.0,26.0,20.0,
+tournament,normal,won,won $10-100,11593,11593.0,4478.0,2599.0,384134.2818709999
+tournament,normal,won,won <= $10,23596,23596.0,9069.0,5303.0,71307.55973400007
+tournament,normal,won,won > $100,3915,3915.0,1443.0,925.0,12018188.580573006

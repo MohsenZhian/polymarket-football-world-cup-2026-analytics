@@ -1,0 +1,4 @@
+var,level,std,strata,coverage
+dtier_cal,1,0.0432,22,0.99787
+dtier_cal,2-3,0.1014,22,0.99787
+dtier_cal,4+,0.2297,22,0.99787

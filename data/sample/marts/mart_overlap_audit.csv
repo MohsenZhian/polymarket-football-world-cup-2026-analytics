@@ -1,0 +1,7 @@
+entry_period,wallet_type,converters_30d,overlapping_windows,first_conversion_in_outcome_window
+build_up,high_frequency,10,0,0
+build_up,market_maker,23,0,0
+build_up,normal,3221,0,0
+tournament,high_frequency,37,21,0
+tournament,market_maker,265,172,16
+tournament,normal,37889,25149,3645

@@ -1,0 +1,31 @@
+timing,tenure,wallet_type,trades,usd_wallet_side,wallets
+1 more than a day before,existing,high_frequency,131718,5628376.066541002,221
+1 more than a day before,existing,market_maker,1610659,150104900.33418158,2573
+1 more than a day before,existing,normal,594052,27326278.080187134,70914
+1 more than a day before,new,high_frequency,13740,286434.48092500254,21
+1 more than a day before,new,market_maker,125538,28356151.51733831,162
+1 more than a day before,new,normal,230531,13351611.579587048,33907
+2 1 hour to 1 day before,existing,high_frequency,493100,22650092.546520818,274
+2 1 hour to 1 day before,existing,market_maker,6619281,1044676768.0589538,4621
+2 1 hour to 1 day before,existing,normal,2016848,161231574.21898758,142685
+2 1 hour to 1 day before,new,high_frequency,114483,5711278.099608913,35
+2 1 hour to 1 day before,new,market_maker,470470,181760663.82629314,295
+2 1 hour to 1 day before,new,normal,1074449,102323045.46359801,83566
+3 last hour before kickoff,existing,high_frequency,199583,14975554.919088138,205
+3 last hour before kickoff,existing,market_maker,2476010,850798421.8361849,4058
+3 last hour before kickoff,existing,normal,720883,114479590.70563245,76239
+3 last hour before kickoff,new,high_frequency,34280,9892870.74701895,36
+3 last hour before kickoff,new,market_maker,196314,249344179.30316877,273
+3 last hour before kickoff,new,normal,330151,83865991.63507853,46567
+4 during the match (0-150 min),existing,high_frequency,532245,23437243.94175545,323
+4 during the match (0-150 min),existing,market_maker,8861368,1867384849.0608497,5239
+4 during the match (0-150 min),existing,normal,3147920,383888522.5370697,116039
+4 during the match (0-150 min),new,high_frequency,78268,5452442.272512012,44
+4 during the match (0-150 min),new,market_maker,455289,150455596.27346167,307
+4 during the match (0-150 min),new,normal,1266481,149396021.1822523,66256
+5 after the match,existing,high_frequency,28638,625692.2872400506,102
+5 after the match,existing,market_maker,241168,106741855.19575074,2196
+5 after the match,existing,normal,138056,34498936.47567095,30009
+5 after the match,new,high_frequency,780,269963.63499600004,17
+5 after the match,new,market_maker,16759,6666424.811624995,144
+5 after the match,new,normal,47967,12277320.838550027,15743
