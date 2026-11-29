@@ -4,10 +4,10 @@ A marketing analysis of global Polymarket. I collected the full history of the 5
 
 ## Key findings
 
-- 10.4% of new wallets were still trading in other markets 1 to 3 months after the final. [Details](#retention-conversion-and-return)
-- What a wallet did in its first 7 days was a sign of whether it would stay or turn out to be a short term user. Wallets that traded on 4 or more of their first 7 days came back 5.3 times as often as wallets that traded on only 1 day. The size and price of the first trade gave no sign of whether a wallet would stay. [Details](#finding-2-the-first-7-days-were-a-sign-of-retention)
+- 10.4% of new wallets were still trading in other markets 1 to 3 months after the final. [Details](#retention-who-came-back)
+- What a wallet did in its first 7 days was a sign of whether it would stay or turn out to be a short term user. Wallets that traded on 4 or more of their first 7 days came back 5.3 times as often as wallets that traded on only 1 day. The first trade (its size, price, result and market) gave almost no sign of whether a wallet would stay. [Details](#finding-2-the-first-7-days-were-a-sign-of-retention)
 - The World Cup also brought dormant wallets back. 30,981 older wallets that had not traded for 3 months or more came back for the tournament. During the tournament they were less active than new wallets, but after the final a larger share of them came back: 13.4% vs 10.4%. [Details](#finding-6-dormant-wallets)
-- The final day brought the most new wallets, but not the best ones. Wallets that came in through the markets on the final match were the least likely to convert, that is, to trade in another market within 7 days of their first trade (15.3%). But they came back as often as the rest (10.2%). [Details](#finding-3-the-final-brought-the-most-new-wallets-not-the-best-ones)
+- The final day brought the most new wallets. Wallets that came in through the markets on the final match were the least likely to convert, that is, to trade in another market within 7 days of their first trade (15.3%). But they came back as often as the rest (10.2%). [Details](#finding-3-the-final-brought-the-most-new-wallets)
 
 ## Recommendations
 
@@ -23,13 +23,13 @@ This data is observational: it shows correlation, not cause. So these are sugges
 
 Python (requests and pandas) to collect and validate the data, Parquet for storage, DuckDB and SQL for the analysis database (with 90 automated tests), pytest and GitHub Actions to run the tests on every push, matplotlib for the charts, Excel to clean the market list by hand, and Google Trends to compare acquisition with searches. I used AI assistants for the code and the documentation (ChatGPT, Codex and Claude Code). What I did and what they did is described in [docs/ai_workflow.md](docs/ai_workflow.md).
 
-## Retention: conversion and return
+## Retention: who came back
 
-About 1 in 10 new wallets (10.4%, or 13,008 wallets) was still trading in other markets 1 to 3 months after the final. 23.4% converted in their first 7 days, meaning they also traded in a market outside the World Cup. These two are not steps of one funnel: 4.9% both converted and came back, 18.4% only converted, and 5.4% came back without converting.
+10.4% of new wallets (13,008 wallets) were still trading in other markets 1 to 3 months after the final. The wallets that came back were not equally active: some traded on 1 day, others on 10 days or more. 6.0% of all new wallets came back on 3 or more days, and 2.9% on 10 or more.
 
-*125,551 regular new wallets; conversion = a trade outside the World Cup within 168 hours of the first trade; return = from Aug 19 to Oct 17. The 100 squares are rounded for display; the exact counts are in the chart legend.*
+*125,551 regular new wallets; return = a trade outside World Cup markets from Aug 19 to Oct 17. Each bar is the share of all new wallets with such a trade on at least that many days.*
 
-![Of 100 new wallets, 23 tried another market and 10 came back](reports/figures/f02_tried_and_came_back.png)
+![After the final, 10% of new wallets came back](reports/figures/f02_came_back_by_days.png)
 
 ## For comparison
 
@@ -37,7 +37,7 @@ There is no exact public benchmark for this measure. Mobile apps keep about 4 to
 
 ## Who stayed
 
-Of the new wallets that stayed, 58% traded on 3 or more days, 62% were still there three months after the final (they also traded in the third month, Sep 18 to Oct 17), and 49% traded football again, in markets outside the World Cup. With the 4,140 dormant wallets that came back, 17,148 wallets stayed in total.
+Of the new wallets that stayed, 58% traded on 3 or more days, 62% were still there three months after the final (they also traded in the third month, Sep 18 to Oct 17), and 49% traded football again, in markets outside the World Cup. With the 4,140 dormant wallets that came back, 17,148 wallets stayed in total. Football here means at least one trade in a soccer market outside the World Cup from Aug 19 to Oct 17; the query is in [sql/analysis/returners_by_category.sql](sql/analysis/returners_by_category.sql).
 
 ## Finding 1: new wallets came with the news
 
@@ -49,21 +49,21 @@ Of the new wallets that stayed, 58% traded on 3 or more days, 62% were still the
 
 ## Finding 2: the first 7 days were a sign of retention
 
-Wallets that were active on 4 or more of their first 7 days came back 5.3 times as often as wallets active on only 1 day (23.0% vs 4.3%, after adjusting for entry week and entry market). The size and price of the first bet give almost no signal for return (AUC of 0.49 for both, where 0.5 means no signal). The number of active days in the first 7 days reaches an AUC of 0.70.
+Wallets that were active on 4 or more of their first 7 days came back 5.3 times as often as wallets active on only 1 day (23.0% vs 4.3%, after adjusting for entry week and entry market). Nothing known at the first bet gives much signal for return: its size and price 0.49 each, whether it won 0.51, and where the wallet entered 0.52 (AUC, where 0.5 means no signal). Volume in the first 7 days reaches 0.63, and the number of active days in the first 7 days 0.70.
 
 *Regular new wallets that entered from Jun 11 to Jul 19; return = a trade outside World Cup markets from Aug 19 to Oct 17.*
 
 ![First 7 days of each wallet: 1 active day, 4.4% came back; 7 active days, 29.2%](reports/figures/f03_first_week_active_days.png)
 
-*AUC of each signal on its own for return; 125,551 wallets, of which 13,008 came back; first 7 days = 7 days from the day of each wallet’s first trade; an AUC below 0.5 means a slightly reversed relationship.*
+*AUC of each signal on its own for return; 125,551 wallets, of which 13,008 came back; first 7 days = 7 days from the day of each wallet’s first trade; volume = official volume in all markets; the entry stage is scored by its own return rate; an AUC below 0.5 means a slightly reversed relationship. Query: [sql/analysis/first_bet_signals.sql](sql/analysis/first_bet_signals.sql).*
 
-![First bet size and price show almost no signal; the first 7 days do](reports/figures/f12_single_signal_auc.png)
+![The first bet shows almost no signal; the first 7 days do](reports/figures/f12_single_signal_auc.png)
 
-## Finding 3: the final brought the most new wallets, not the best ones
+## Finding 3: the final brought the most new wallets
 
-The final day brought more new wallets than any other single day (6,647, Finding 1). But the 5,369 wallets that came in through the markets on the final match converted the least (15.3%), and they came back as often as the rest (10.2%).
+The final day brought more new wallets than any other single day (6,647, Finding 1). But the 5,369 wallets that came in through the markets on the final match converted the least (15.3%), and they came back as often as the rest (10.2%). On a stricter measure, return on 3 or more days, they were a little lower: 4.6% against 6.0% for the rest.
 
-*Same population and same definition of return. Entry point = the first World Cup market the wallet traded; “Team markets (whole tournament)” means markets such as “Which team will win the World Cup?”. The “Other” group is not shown, because it is too small to compare.*
+*Same population and same definition of return. The 6,647 counts wallets by the day of their first trade; the 5,369 counts them by the market of their first trade (Jul 15 to 19), so 2,630 wallets of the final day that entered through other markets are in other rows. Entry point = the first World Cup market the wallet traded; “Team markets (whole tournament)” means markets such as “Which team will win the World Cup?”. The “Other” group is not shown, because it is too small to compare.*
 
 ![Entry point changed how many tried other markets, not how many came back](reports/figures/f04_entry_stage.png)
 

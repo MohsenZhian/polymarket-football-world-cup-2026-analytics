@@ -93,3 +93,36 @@ def test_no_wallet_level_columns():
         with open(p, encoding='utf-8') as f:
             header = f.readline().lower()
         assert not any(b in header for b in bad), p
+
+
+def test_return_depth_is_nested_and_matches_staircase(reg):
+    n = [int(reg[m]['numerator']) for m in ('M06', 'M31', 'M07', 'M32', 'M33')]
+    assert n == sorted(n, reverse=True)                     # 1+, 2+, 3+, 5+, 10+ return dates
+    st = {r['step']: float(r['share']) for r in rows(S / 'v2' / 'staircase.csv')}
+    for step, m in [('return_any', 'M06'), ('return_2days', 'M31'), ('return_3days', 'M07'), ('return_5days', 'M32'), ('return_10days', 'M33')]:
+        assert abs(st[step] - float(reg[m]['value'])) < 1e-6, step
+
+
+def test_first_bet_signals(reg):
+    a = {r['f']: r for r in rows(S / 'v2' / 'auc_first_bet.csv')}
+    c = {r['f']: r for r in rows(S / 'v2' / 'auc_calendar.csv')}
+    for r in a.values():
+        assert int(r['n']) == int(reg['M04']['numerator']) and int(r['pos']) == int(reg['M06']['numerator'])
+    for f in ('first_bet_usd', 'first_bet_price', 'active_days_week1'):
+        assert abs(float(a[f]['auc']) - float(c[f]['auc'])) < 1e-9, f   # same signal, same number in both tables
+    for f in ('first_bet_usd', 'first_bet_price', 'first_bet_won', 'entry_stage'):
+        assert 0.45 < float(a[f]['auc']) < 0.55, f                       # what is known at the first bet: about 0.5
+    assert float(a['active_days_week1']['auc']) == max(float(r['auc']) for r in a.values())
+
+
+def test_final_day_by_day_and_by_market(reg):
+    acq = {r['date_ny']: int(r['new_wallets']) for r in rows(S / 'marts' / 'mart_acq_daily.csv')}
+    assert int(reg['M34']['numerator']) == acq['2026-07-19'] == 6647     # slide 3, by day
+    assert int(reg['M35']['numerator']) <= int(reg['M22']['numerator'])   # slide 4 counts by market (Jul 15 to 19)
+
+
+def test_returners_by_category(reg):
+    g = {r['grp']: r for r in rows(S / 'v2' / 'returners_by_category.csv')}
+    assert int(g['new']['n_ret']) == int(reg['M06']['numerator'])
+    assert 0.48 < float(g['new']['soccer']) < 0.50                         # "49% traded football again"
+    assert float(g['new']['soccer']) <= float(g['new']['sports'])

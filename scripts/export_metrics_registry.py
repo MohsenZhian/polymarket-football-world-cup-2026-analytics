@@ -54,6 +54,13 @@ ROWS = [
  ('M28', 'market makers', 'all wallets', 'paid liquidity rewards + maker rebates on >= 30 days and >= $200, or >= $1,000 in total', "SELECT count(*) FROM v_wallet WHERE wallet_type = 'market_maker'", 'SELECT count(*) FROM v_wallet', 'share', 'sql/70_v_wallet.sql wallet_type'),
  ('M29', 'high-frequency wallets', 'all wallets', 'on average >= 500 trades per active trading day, not a market maker', "SELECT count(*) FROM v_wallet WHERE wallet_type = 'high_frequency'", 'SELECT count(*) FROM v_wallet', 'share', 'sql/70_v_wallet.sql wallet_type'),
  ('M30', 'World Cup trade rows', 'fact_wc_trade', 'wallet-side fill rows (both sides of a fill may appear)', 'SELECT count(*) FROM fact_wc_trade', None, 'rows', 'sql/30_fact_wc_trade.sql'),
+ # depth of return (slide 5, README figure F2): nested, M06 >= M31 >= M07 >= M32 >= M33
+ ('M31', 'return on 2+ dates', HEAD_POP, RET + ', on at least 2 distinct dates', f'SELECT count(*) FROM v_wallet_v2 WHERE {HEAD} AND return_dates >= 2', f'SELECT count(*) FROM v_wallet_v2 WHERE {HEAD}', 'share', 'sql/82_definitions_v2.sql return_dates'),
+ ('M32', 'return on 5+ dates', HEAD_POP, RET + ', on at least 5 distinct dates', f'SELECT count(*) FROM v_wallet_v2 WHERE {HEAD} AND return_dates >= 5', f'SELECT count(*) FROM v_wallet_v2 WHERE {HEAD}', 'share', 'sql/82_definitions_v2.sql return_dates'),
+ ('M33', 'return on 10+ dates', HEAD_POP, RET + ', on at least 10 distinct dates', f'SELECT count(*) FROM v_wallet_v2 WHERE {HEAD} AND return_dates >= 10', f'SELECT count(*) FROM v_wallet_v2 WHERE {HEAD}', 'share', 'sql/82_definitions_v2.sql return_dates'),
+ # the final day counted by day (slide 3: 6,647) and by entry market (slide 4: 5,369 = M22)
+ ('M34', 'newcomers on the final day', 'all newcomers, all wallet types', 'first World Cup trade on 2026-07-19 NY (counted by day)', "SELECT count(*) FROM v_wallet WHERE is_new AND first_wc_date_ny = DATE '2026-07-19'", None, 'wallets', 'sql/40_dim_wallet.sql'),
+ ('M35', 'final-day newcomers who entered through a final-match market', HEAD_POP + ', first World Cup trade on 2026-07-19 NY', "first_wc_stage = 'final'; the rest entered through whole-tournament and other markets", f"SELECT count(*) FROM v_wallet_v2 WHERE {HEAD} AND first_wc_date_ny = DATE '2026-07-19' AND first_wc_stage = 'final'", f"SELECT count(*) FROM v_wallet_v2 WHERE {HEAD} AND first_wc_date_ny = DATE '2026-07-19'", 'share', 'sql/40_dim_wallet.sql first_wc_stage'),
 ]
 
 def main():

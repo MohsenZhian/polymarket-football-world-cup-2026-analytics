@@ -21,7 +21,9 @@ after the final are excluded from rates and reported separately.
 
 - **A1. 86% of newcomers arrived during the tournament.** 125,952 of 146,655 newcomers made
   their first World Cup trade between 11 June and 19 July. Opening day 5,536 newcomers, final
-  day 6,647. *verified*
+  day 6,647 (counted by day, all wallet types). Of the 6,639 regular ones of the final day,
+  4,009 entered through a market on the final match and 2,630 through whole-tournament and
+  other markets (registry M34, M35); B7 counts by market instead. *verified*
 - **A2. Newcomer share rose as the tournament approached.** Share of entering wallets that were
   new: 8% before 16 May, 16% in the build-up (16 May – 10 Jun), 39% during the tournament.
   *verified*
@@ -36,7 +38,10 @@ after the final are excluded from rates and reported separately.
 
 - **B1. 23.4% converted, 10.4% returned.** 29,338 converted within 168 h; 13,008 traded a
   non-World-Cup market in months 2–3 after the final; 7,511 (6.0%) on 3+ dates; 5,293 (4.2%)
-  in both months. *verified*
+  in both months. Depth of return: 2+ dates 7.4%, 5+ dates 4.5%, 10+ dates 2.9% (registry
+  M31 to M33, `data/sample/v2/staircase.csv`). Of the 13,008 that came back, 49% traded a
+  soccer market outside the World Cup in the same window (`data/sample/v2/returners_by_category.csv`,
+  `sql/analysis/returners_by_category.sql`). *verified*
 - **B2. Not a nested funnel.** Both 6,190 (4.9%), converted only 23,148 (18.4%), returned only
   6,818 (5.4%), neither 89,395 (71.2%). *verified*
 - **B3. Month by month: 12.5%, 8.1%, 6.5%.** Share of the population active in other markets
@@ -49,17 +54,22 @@ after the final are excluded from rates and reported separately.
   one active day, 10.1% for 2–3, 23.0% for 4+ (5.3x). Raw: 4.4% (1 day) .. 29.2% (7 days); exact counts in `data/sample/v2/fw_days_cal_exact.csv`.
   An earlier 168-hour definition gave 5.6x; it was replaced because a rolling 168 hours can
   touch eight calendar dates, which is hard to explain. *verified; association*
-- **B5. First-bet size and price do not separate stayers from leavers.** Single-signal AUC for
-  return, each signal on its own: first bet size 0.49, first bet price 0.49, converted in 7 days 0.64,
-  World Cup markets in the first 7 days 0.67, trades in the first 7 days 0.68, active days in the
-  first 7 days 0.70 (each wallet's own first 7 calendar days; `data/sample/v2/auc_calendar.csv`;
-  an earlier 168 hour version gave 0.49 / 0.51 / 0.64 / 0.69 / 0.71 / 0.71). *verified; in sample,
-  no held out model*
+- **B5. The first bet barely separates stayers from leavers.** Single-signal AUC for return,
+  each signal on its own: first bet size 0.49, first bet price 0.49, first bet won 0.51, entry
+  stage 0.52 (scored by its own return rate, so an upper bound), official volume in the first
+  7 days 0.63, converted in 7 days 0.64, World Cup markets in the first 7 days 0.67, trades in
+  the first 7 days 0.68, active days in the first 7 days 0.70 (each wallet's own first 7
+  calendar days; `data/sample/v2/auc_first_bet.csv` from `sql/analysis/first_bet_signals.sql`,
+  and `data/sample/v2/auc_calendar.csv`; an earlier 168 hour version gave 0.49 / 0.51 / 0.64 /
+  0.69 / 0.71 / 0.71). Results during the World Cup (in profit, used combos) reach 0.55 to 0.58.
+  *verified; in sample, no held out model*
 - **B6. First destination: 5-minute crypto.** Of 7-day activators, 40% first traded a
   5-minute crypto market (return 15%), 20% other sports (27%), 10% esports (26%); inside
   sports, soccer is a minority. *verified; descriptive*
-- **B7. Final-match entrants: many, not better.** 5,369 wallets; conversion 15.3% (lowest),
-  return 10.2% (group stage 10.8%); median 2 World Cup trades. The earlier "final-week
+- **B7. Final-match entrants: converted least, returned as often.** 5,369 wallets whose first
+  World Cup trade was in a market on the final match (1,360 of them entered Jul 15 to 18);
+  conversion 15.3% (lowest), return 10.2% (group stage 10.8%); on 3+ dates 4.6% against 6.0%
+  for the rest; median 2 World Cup trades. The earlier "final-week
   entrants retained best" result was an artefact of overlapping windows and is withdrawn.
   *verified*
 - **B8. Winners of a near-50¢ first bet converted more, returned barely more.** Among 12,217
@@ -98,7 +108,7 @@ after the final are excluded from rates and reported separately.
   resolution sums to −$36.4 m; BUY rows paid $31.2 m above price × size and SELL rows received
   $4.3 m below it. Consistent with trading fees; not verified fill by fill, and not platform
   revenue. *verified as a gap*
-- **C5. Biggest-money player depends on the count.** Ronaldo leads on all buy-side dollars
+- **C5. Who attracted the most money depends on the count.** Ronaldo leads on all buy-side dollars
   ($62.7 m, mostly "Will Ronaldo cry?" after the answer was known); excluding trades at
   >= 98¢ or <= 2¢, Messi leads ($15.7 m) and also has the most wallets (25,822). *verified;
   side topic*

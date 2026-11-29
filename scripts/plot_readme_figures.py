@@ -147,6 +147,13 @@ def preflight(data):
     for r, vals in zip(read(data,"v2/sensitivity.csv"), [(23.4,10.4,74),(23.3,10.3,76),(23.4,10.4,70),(23.4,10.4,66),(23.3,10.3,75),(23.4,10.4,71),(23.3,10.3,74),(23.4,10.4,74),(23.2,10.3,74)], strict=True):
         for k,v in zip(("c7_new","r_new","mm_share"), vals):
             check(100*float(r[k]), v, f"sensitivity.csv {r['days']}/{r['d1']}/{r['big']}/{r['hf']} {k}", .5 if k=="mm_share" else .05)
+    st = {r["step"]: float(r["share"]) for r in read(data, "v2/staircase.csv")}
+    for k, v in [("return_any",10.4),("return_2days",7.4),("return_3days",6.0),("return_5days",4.5),("return_10days",2.9)]:
+        check(100*st[k], v, f"staircase.csv {k}", .05)
+    for r,v in zip(read(data,"v2/auc_first_bet.csv"), [.487,.491,.514,.518,.631,.703], strict=True):
+        check(r["auc"],v,f"auc_first_bet.csv {r['f']}",.0005)
+        check(r["n"],125551,f"auc_first_bet.csv {r['f']} n")
+        check(r["pos"],13008,f"auc_first_bet.csv {r['f']} pos")
     for r,v in zip(read(data,"v2/auc_calendar.csv"), [.487,.491,.635,.672,.683,.703], strict=True):
         check(r["auc"],v,f"auc_calendar.csv {r['f']}",.0005)
         check(r["n"],125551,f"auc_calendar.csv {r['f']} n")
@@ -224,27 +231,18 @@ def f1(data, out):
 
 
 def f2(data,out):
-    rows=read(data,"v2/two_by_two.csv"); total=sum(int(r["n"]) for r in rows)
-    groups=[("True","1","Tried and came back",GREEN),("False","1","Came back without trying",BLUE),("True","0","Tried, did not come back",AMBER),("False","0","Neither",GREY)]
-    counts=[next(int(r["n"]) for r in rows if r["c7"]==c and r["R"]==ret) for c,ret,_,_ in groups]
-    # Brief's approved illustrative allocation, not largest-remainder rounding.
-    # Exact CSV counts remain in the legend; preserve headline marginals:
-    # 23 tried (5 + 18), 10 returned (5 + 5), and 100 squares overall.
-    cells=[5,5,18,72]
-    fig=canvas("F2","Of 100 new wallets, 23 tried another market and 10 came back",
-               "125,551 regular new wallets; tried = trade outside World Cup markets within 168 hours; came back = Aug 19 to Oct 17.\nIllustrative allocation to 100 squares; exact wallet counts appear in the legend.","v2/two_by_two.csv")
-    ax=fig.add_axes((.07,.20,.42,.56)); ax.set(xlim=(0,10),ylim=(0,10),aspect="equal"); ax.axis("off")
-    index=0
-    for count,(_,_,_,color) in zip(cells,groups):
-        for _ in range(count):
-            x=index%10;y=9-index//10
-            ax.add_patch(FancyBboxPatch((x+.07,y+.07),.86,.86,boxstyle="round,pad=0,rounding_size=.16",facecolor=color,edgecolor="none"));index+=1
-    for i,((_,_,label,color),count,n) in enumerate(zip(groups,cells,counts)):
-        y=.70-i*.139
-        fig.text(.54,y,str(count),fontsize=30,fontweight="bold",color=MUTED if color==GREY else color)
-        fig.text(.605,y+.012,label,fontsize=16,fontweight="bold")
-        fig.text(.605,y-.027,f"n = {n:,} wallets",fontsize=14.4,color=MUTED)
-    save(fig,out,"f02_tried_and_came_back.png")
+    st={r["step"]:float(r["share"]) for r in read(data,"v2/staircase.csv")}
+    keys=[("return_any","At least\n1 day"),("return_2days","2 or more\ndays"),("return_3days","3 or more\ndays"),("return_5days","5 or more\ndays"),("return_10days","10 or more\ndays")]
+    fig=canvas("F2","After the final, 10% of new wallets came back",
+               CAP+"\nEach bar: share of all new wallets with a trade outside World Cup markets on at least that many days.","v2/staircase.csv",
+               subtitle="The wallets that came back were not equally active: some traded on 1 day, others on 10 days or more")
+    ax=axis(fig,(.09,.20,.86,.52))
+    vals=[100*st[k] for k,_ in keys]
+    ax.bar(range(5),vals,color=[AMBER]+[GREEN]*4,width=.58)
+    ax.set(ylim=(0,12.5),ylabel="Share of new wallets");ax.yaxis.set_major_formatter(PercentFormatter(100,decimals=0))
+    ax.set_xticks(range(5),[label for _,label in keys])
+    for i,v in enumerate(vals): ax.text(i,v+.25,f"{number(v)}%",ha="center",fontweight="bold")
+    save(fig,out,"f02_came_back_by_days.png")
 
 
 def f3(data,out):
@@ -458,15 +456,15 @@ def f11(data,out):
 
 
 def f12(data,out):
-    rows=read(data,"v2/auc_calendar.csv")
-    labels={"first_bet_usd":"First bet size","first_bet_price":"First bet price","tried_other_7d":"Tried another market in 7 days","markets_week1":"World Cup markets traded in the first 7 days","trades_week1":"Trades in the first 7 days","active_days_week1":"Active days in the first 7 days"}
-    fig=canvas("F12","First bet size and price show almost no signal; the first 7 days do",
-               "Single signal AUC for coming back (trade outside World Cup markets Aug 19 to Oct 17); 125,551 regular new wallets.\n13,008 came back; first 7 days = 7 calendar days from the first trade; raw AUC below 0.5 = slightly reversed relationship.","v2/auc_calendar.csv")
+    rows=read(data,"v2/auc_first_bet.csv")
+    labels={"first_bet_usd":"First bet size","first_bet_price":"First bet price","first_bet_won":"First bet won","entry_stage":"Where it entered","volume_week1":"Volume in the first 7 days","active_days_week1":"Active days in the first 7 days"}
+    fig=canvas("F12","The first bet shows almost no signal; the first 7 days do",
+               "Single signal AUC for coming back (trade outside World Cup markets Aug 19 to Oct 17); 125,551 regular new wallets, 13,008 came back.\nFirst 7 days = 7 calendar days from the first trade; volume = official volume (shares), all markets; entry stage scored by its own return rate.","v2/auc_first_bet.csv")
     ax=axis(fig,(.39,.25,.54,.48),grid="x")
     for i,r in enumerate(rows):
-        v=float(r["auc"]);color=GREY if i<2 else BLUE if i==2 else GREEN
+        v=float(r["auc"]);color=GREY if i<4 else BLUE if i==4 else GREEN
         ax.barh(i,v-.5,left=.5,height=.52,color=color)
-        ax.text(v-.007 if v<.5 else v+.007,i,f"{number(v,3)}",ha="right" if v<.5 else "left",va="center",fontweight="bold",color=MUTED if i<2 else color)
+        ax.text(v-.007 if v<.5 else v+.007,i,f"{number(v,3)}",ha="right" if v<.5 else "left",va="center",fontweight="bold",color=MUTED if i<4 else color)
     ax.axvline(.5,color=MUTED,lw=1.5,ls=(0,(4,4)))
     ax.set(xlim=(.45,.75),ylim=(5.7,-.7),xlabel="Raw AUC, each signal on its own")
     ax.set_xticks([.45,.5,.55,.6,.65,.7,.75]);ax.set_yticks(range(6),[labels[r["f"]] for r in rows])
