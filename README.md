@@ -255,4 +255,4 @@ Three ways, from easy to hard.
 
 The code is under the MIT license. The repository publishes only aggregate tables; the raw history and the wallet identifiers are not published. The data was collected for research from the public Polymarket APIs; Polymarket, Gamma and Polygon data belong to their own sources.
 
-Mohsen Zhian · Data Analyst · November 2026
+Mohsen Zhian · Data Analyst · [LinkedIn](https://www.linkedin.com/in/mohsenzhian) · November 2026
